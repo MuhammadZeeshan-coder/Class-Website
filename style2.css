@@ -1,0 +1,202 @@
+
+nav {
+    display: flex;
+    background-color: #1784BF;
+    align-items: center;
+    font-size: 20px;
+    justify-content: space-around;
+    position: sticky;
+    top: 0;
+    text-indent: 15px;
+    font-weight: 600;
+    flex-wrap: wrap;
+    height: fit-content;
+}
+
+.item:hover {
+    color: black;
+}
+
+
+li {
+    list-style: none;
+    display: inline-flex;
+
+}
+
+a {
+    text-decoration: none;
+    margin-left: 15px;  
+    color: #ffffff;
+}
+div.batch{
+    border: 2px solid black;
+    border-radius: 10px;
+    padding: 8px;
+    width: fit-content;
+    margin-left: 25px;
+    margin-top: 100px;
+    font-size: 28px;
+    font-weight: 600;
+    font-family:sans-serif ;
+    background-color:skyblue;
+    color: black;
+}
+div h1{
+    text-transform: uppercase;
+    font-family: Roboto;
+    font-size: 45px;
+    margin-left: 24px;
+    font-weight: 700;
+    text-decoration: underline;
+}
+p.intro{
+    font-size: 30px;
+    text-transform: capitalize;
+    margin-left: 30px;
+    font-weight: 400;
+    font-family: sans-serif;
+    line-height: 40px;
+}
+div.main{
+    display: flex;
+}
+div.semi{
+    margin-top: 80px;
+}
+img.zeeshan{
+    width: 350px;
+    height: 350px;
+    border: 2px solid black;
+    border-radius: 10px;
+    margin-top: 150px;
+    margin-left: 450px;
+}
+button.hire{
+    background-color:  rgb(58, 127, 196);
+    color: white;
+    border: 2px solid black;
+    border-radius: 25px;
+    text-transform: capitalize;
+    font-size: 18px;
+    padding-top: 12px;
+    padding-bottom: 12px;
+    padding-left: 25px;
+    padding-right: 25px;
+    margin-left: 30px;
+}
+/* skill section */
+h1.main-heading{
+    text-align: center;
+    font-size: 45px;
+    font-family: Roboto;
+    text-decoration: underline;
+    text-transform: capitalize;
+}
+table.skills{
+    /* border: 3px solid#1E1E1E; */
+    background-color: rgb(255, 255, 255);
+    display: flex;
+    border-spacing: 150px 18px; 
+}
+td{
+    /* border: 2px solid black; */
+    text-align: center;
+    line-height: 23px;
+    font-size: 20px;
+    font-family: sans-serif;
+}
+/* service page start */
+table.service{
+
+    background-color: rgb(255, 255, 255);
+    display: flex;
+    border-spacing: 250px 18px;
+    justify-content: space-around;
+    img{
+        border-radius: 15px;
+    }
+}
+th{
+    font-size: 21px;
+}
+/* project section */
+.project{
+     background-color: rgb(255, 255, 255);
+    display: flex;
+    border-spacing: 50px 18px;
+    justify-content: space-around
+}
+.P-data{
+    border: 2px solid black;
+}
+th{
+    border: 2px solid black;
+    color: rgb(0, 0, 0);
+    background-color:lightblue;
+    border-radius: 12px;
+}
+/* CONTACT PAGE */
+div.entry-form{
+    justify-content: center;
+    display: flex;
+}
+fieldset{
+    width: 210px;
+    height: fit-content;
+    background-color: rgb(131, 165, 200);
+    border: 3px solid black;
+    border-radius: 12px;
+}
+legend{
+    background-color:silver;
+    font-size: 16px;
+    color: black;
+    text-shadow: 20px;
+}
+form{
+    background-color: rgb(131, 165, 200);;
+}
+.form{
+    padding: 6px;
+    border: 2px solid black;
+    border-radius: 7px ;
+    margin: 4px;
+}
+.button{
+    padding: 10px;
+    border-radius: 15px;
+    margin-top: 15px;
+    font-size: 15px;
+    background-color:  rgb(58, 127, 196);
+    color: white;
+    padding-left: 20px;
+    padding-right: 20px;
+    margin-left: 12px;
+}
+.heading-two{
+    font-size: 25px; 
+    font-family: sans-serif;
+}
+a img {
+    margin-left: -10px;
+}
+footer{
+    background-color: #1784BF;
+    color: white;
+    height: 100px;
+    display: flex;
+    align-items:center;
+}
+h3{
+    padding-top: 12px;
+    padding-left: 30px;
+    font-size: 24px;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    text-transform: capitalize;
+    text-decoration: underline;
+}
+.follow{
+    padding-top: 12px;
+    margin-left: 12px;
+}
